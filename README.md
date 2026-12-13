@@ -2,7 +2,7 @@
 
 Post-quantum keys for Robinhood Chain. Every wallet that has sent a transaction has already published its public key; Frostkey starts with the keys.
 
-[frostkey.org](https://frostkey.org) · [Code](https://github.com/frostkeyhq/frostkey) · [npm frostkey-cli](https://www.npmjs.com/package/frostkey-cli) · [GitHub Packages](https://github.com/frostkeyhq/frostkey/pkgs/npm/frostkey-cli)
+[frostkey.org](https://frostkey.org) · [X @frostkeyvault](https://x.com/frostkeyvault) · [Code](https://github.com/frostkeyhq/frostkey) · [npm frostkey-cli](https://www.npmjs.com/package/frostkey-cli) · [GitHub Packages](https://github.com/frostkeyhq/frostkey/pkgs/npm/frostkey-cli)
 
 | Tool | What it does | What it never does |
 |---|---|---|
@@ -13,10 +13,11 @@ Post-quantum keys for Robinhood Chain. Every wallet that has sent a transaction 
 
 **Where it stands**
 
-- Web app live at frostkey.org: real key derivation, signing, decoding and a live scanner
-- CLI: `npx frostkey-cli scan <address>` on npm, also on GitHub Packages as `@frostkeyhq/frostkey-cli`: `scan`, `decode`, `verify`, `keygen`, `derive` (8 tests, including the official BIP-39 vector)
-- Next: the vault contract on Robinhood Chain (key rotation, SLH-DSA recovery, duress lockdown)
-- Phase 01 engine internally audited. The vault contract is not deployed yet, so signed intents can't be executed on-chain. Nothing here is investment advice
+- Vault contract live on Robinhood Chain mainnet, source verified on Sourcify (exact match): factory [`0x37B122dC60C548da2B06224E65897C14833B1219`](https://repo.sourcify.dev/4663/0x37B122dC60C548da2B06224E65897C14833B1219). Only an ML-DSA-65 signature moves funds; no owner, no admin, no upgrade
+- First mainnet withdrawal authorized by an ML-DSA-65 signature and checked on chain: [`0x1a67…fa73`](https://robinhoodchain.blockscout.com/tx/0x1a6735f87f6bb2bc4b360ce56013b7c0c8e97b6e09b87c9d0859683f2e6bfa73). Everything read live as JSON: [frostkey.org/api/vault](https://frostkey.org/api/vault)
+- Web app at [frostkey.org/app](https://frostkey.org/app): key derivation, signing, your own vault, decoder and a live scanner
+- CLI: `npx frostkey-cli scan <address>` on npm, also on GitHub Packages as `@frostkeyhq/frostkey-cli`: `scan`, `decode`, `verify`, `keygen`, `derive` (16 tests, including the official BIP-39 vector)
+- Internal review with [reproducible checks](https://github.com/frostkeyhq/frostkey/blob/main/AUDIT.md), not independently audited: start with small amounts. $FROST is not launched yet. Nothing here is investment advice
 
 **Logo**
 
