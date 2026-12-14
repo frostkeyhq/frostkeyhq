@@ -15,9 +15,10 @@ Post-quantum keys for Robinhood Chain. Every wallet that has sent a transaction 
 
 - Vault contract live on Robinhood Chain mainnet, source verified on Sourcify (exact match): factory [`0x37B122dC60C548da2B06224E65897C14833B1219`](https://repo.sourcify.dev/4663/0x37B122dC60C548da2B06224E65897C14833B1219). Only an ML-DSA-65 signature moves funds; no owner, no admin, no upgrade
 - First mainnet withdrawal authorized by an ML-DSA-65 signature and checked on chain: [`0x1a67…fa73`](https://robinhoodchain.blockscout.com/tx/0x1a6735f87f6bb2bc4b360ce56013b7c0c8e97b6e09b87c9d0859683f2e6bfa73). Everything read live as JSON: [frostkey.org/api/vault](https://frostkey.org/api/vault)
+- $FROST is live on Robinhood Chain: [`0xf3eC046cB7AbBf109762B2f87D502548998eA428`](https://robinhoodchain.blockscout.com/token/0xf3eC046cB7AbBf109762B2f87D502548998eA428). Signature self-test against the deployed contracts: [frostkey.org/api/selftest](https://frostkey.org/api/selftest)
 - Web app at [frostkey.org/app](https://frostkey.org/app): key derivation, signing, your own vault, decoder and a live scanner
 - CLI: `npx frostkey-cli scan <address>` on npm, also on GitHub Packages as `@frostkeyhq/frostkey-cli`: `scan`, `decode`, `verify`, `keygen`, `derive` (16 tests, including the official BIP-39 vector)
-- Internal review with [reproducible checks](https://github.com/frostkeyhq/frostkey/blob/main/AUDIT.md), not independently audited: start with small amounts. $FROST is not launched yet. Nothing here is investment advice
+- Internal review with [reproducible checks](https://github.com/frostkeyhq/frostkey/blob/main/AUDIT.md), not independently audited: start with small amounts. Nothing here is investment advice
 
 **Logo**
 
